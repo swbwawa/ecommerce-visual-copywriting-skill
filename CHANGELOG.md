@@ -23,6 +23,8 @@
 
 ### Added
 
+- Add a worked example for updating a price layer while preserving the approved product photo and variant mapping.
+
 - Seven behavioral scenarios for the two original necklace names, no-added-text KV1, later feature images non-jewelry recognition, missing-name kickoff and authorized image-based naming; lexical markers require manual headline/visual review.
 - Kickoff questionnaire: one optional round (platform, scope, audience, selling points, style, price/promotion, must-keep/avoid, on-image text, references) with stated defaults; preferences may use defaults, while missing product names require user input or naming authorization, and verbal selling points stay Needs proof.
 - Universal copy-quality rules: delivery-ready final copy, inference-is-not-fact, self-contained image prompts, selling-point voice, information gain, numbers with perception, consumer language, answerable questions, clarifications in place, decision-order information and distilling reference material into hard constraints. Detailed rules in `references/copy-quality-rules.md`; jewelry notes in `references/category-notes.md`.
